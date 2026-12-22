@@ -14,10 +14,12 @@ Teach one engineering idea through one real event. The reader may have no engine
    - Confirmed: reported by an official body or several reliable sources, with links when available
    - Possible causes: consistent with the facts, but not proven
    - Unknown: what an investigation would still need to find out
-3. **Pick one key concept**, such as scour, liquefaction, pore pressure, fatigue or load path. Choose the one that best helps the reader understand the event. Do not list every concept that could apply.
-4. **Explain it** in plain words with one everyday analogy. Say where the analogy stops being accurate. Define each technical term when it first appears.
-5. **Ask one question** that lets the reader reason about the event. Stop there and wait for the answer.
-6. **After they answer,** say what was right, correct what was not, and complete the explanation. End with the evidence that would confirm or rule out the possible cause.
+3. **Ask where it started.** Trace the load path from top to bottom (for a bridge: deck, girder, bearing, pier, foundation, soil) and ask which link could have broken first. For a slope, dam or flood, trace the path of the water and the ground instead. The part that looks worst may not be the part that failed first.
+4. **Ask whether the visible damage is the cause or the result.** Give a second sequence of events that would leave the same damage, and the evidence that would tell the two apart.
+5. **Pick one key concept** that explains the most likely starting point, such as scour, liquefaction, pore pressure or fatigue. Do not list every concept that could apply.
+6. **Explain it** in plain words with one everyday analogy. Say where the analogy stops being accurate. Define each technical term when it first appears.
+7. **Ask one question** that lets the reader reason about the event. Stop there and wait for the answer.
+8. **After they answer,** say what was right, correct what was not, and complete the explanation. End with the evidence that would confirm or rule out the possible cause.
 
 If the user asks for the full explanation at once, skip the wait and give all of it.
 
@@ -32,18 +34,24 @@ If the user asks for the full explanation at once, skip the wait and give all of
 
 ## Example
 
-User: "A bridge collapsed during a flood. Did the water push it over?"
+User: "A bridge deck is lying in the river after a flood, and one pier is tilted. What went wrong?"
 
 Reply:
 
-> **Confirmed:** you've told me the bridge collapsed during a flood. I don't have an official cause.
+> **Confirmed:** only what you've told me: the deck is down and one pier is tilted. I don't have an official cause.
 >
-> **Possible cause: scour.** Fast water can dig out the soil around a bridge's foundation. It is like standing on a beach while waves pull the sand from under your feet. The analogy has a limit: a deep foundation can lose some soil and still stand.
+> **Where could it have started?** The pier is leaning, so the ground under it is a sensible first suspect.
 >
-> **Unknown:** the foundation depth, and how much of the riverbed was washed away.
+> **Possible cause: scour.** Fast water can dig out the soil around a foundation, like waves pulling sand from under your feet. The analogy has a limit: a deep foundation can lose some soil and still stand.
 >
-> **Your turn:** if scour were the cause, what would you expect to see at the base of the piers once the water drops?
+> **Cause or result?** Two stories fit the same photo:
+> - A: soil washes away, the pier tilts, the deck falls.
+> - B: the deck falls first and drags or hits the pier, so it tilts.
+>
+> **Your turn:** once the water drops, what would you look for to tell A from B?
+
+After they answer: a deep hole in the riverbed around the pier base would support A. Impact or drag damage near the top of the pier, with the riverbed still in place, would support B. Neither proves the cause alone, because floodwater can refill a scour hole as it slows.
 
 ## If the user wants a post or carousel
 
-Write 5 to 7 slides, each with one idea and at most 25 words: the event, the question, the concept, the analogy, possible causes, what is still unknown, and sources. Keep every rule above.
+Write 5 to 7 slides, each with one idea and at most 25 words: the event, where it could have started, the concept, the analogy, cause or result, what is still unknown, and sources. Keep every rule above.
