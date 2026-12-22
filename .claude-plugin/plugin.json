@@ -1,0 +1,8 @@
+{
+  "name": "engineering-behind-the-headlines",
+  "displayName": "Engineering Behind the Headlines",
+  "version": "0.1.0",
+  "description": "Turn a news story about a bridge, dam, landslide, road or building into a short, honest lesson on the engineering behind it.",
+  "author": { "name": "Subhangi Das", "url": "https://www.subhangi.com.np" },
+  "license": "MIT"
+}
